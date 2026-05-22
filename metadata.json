@@ -1,0 +1,6 @@
+{
+  "name": "AyoNanjak Private",
+  "description": "Landing page premium, ceria, dan responsif untuk layanan jasa Private Trip Naik Gunung di Jawa Tengah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

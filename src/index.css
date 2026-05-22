@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  
+  /* Premium Earthy & Adventure Nature Palette */
+  --color-forest-50: #f2f7f3;
+  --color-forest-100: #e2ede5;
+  --color-forest-200: #c6dbc9;
+  --color-forest-300: #9ebea3;
+  --color-forest-400: #719b78;
+  --color-forest-500: #4e7655;
+  --color-forest-600: #3b5c41;
+  --color-forest-700: #304a35;
+  --color-forest-800: #283c2c;
+  --color-forest-900: #12331d;
+  --color-forest-950: #0a1d10;
+
+  --color-terracotta-50: #fffaf7;
+  --color-terracotta-100: #feece3;
+  --color-terracotta-200: #fcd5c3;
+  --color-terracotta-300: #f9b494;
+  --color-terracotta-400: #f48555;
+  --color-terracotta-500: #ea580c;
+  --color-terracotta-600: #ca3e07;
+  --color-terracotta-700: #a72f05;
+  --color-terracotta-800: #852608;
+  --color-terracotta-900: #6b2009;
+
+  --color-canvas: #fcfaf5;
+  --color-canvas-light: #fefdfc;
+  --color-canvas-dark: #f4f1e9;
+
+  /* Custom Glow and Shadow effects */
+  --shadow-premium: 0 20px 40px -15px rgba(18, 51, 29, 0.08);
+  --shadow-glow: 0 10px 30px -10px rgba(234, 88, 12, 0.25);
+  --shadow-glow-green: 0 10px 30px -10px rgba(18, 51, 29, 0.2);
+}
+
+/* Custom scrollbar and smooth scroll */
+html {
+  scroll-behavior: smooth;
+  background-color: #fcfaf5;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fcfaf5;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd3cb;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #aab6aa;
+}
+
+/* Accent glass container */
+.glass-panel {
+  background: rgba(254, 253, 252, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.glass-panel-dark {
+  background: rgba(18, 51, 29, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
